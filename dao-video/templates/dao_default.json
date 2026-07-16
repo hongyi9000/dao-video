@@ -1,0 +1,85 @@
+{
+  "version": "3.1",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "bg_color": "#0d0d14"
+  },
+
+  "resources": {
+    "background": { "type": "image", "path": "图片/1.png" },
+    "logo": { "type": "image", "path": "logo/logo.png" }
+  },
+
+  "layers": [
+    {
+      "id": "bg_image",
+      "type": "image",
+      "resource": "background",
+      "anchor": "center_center",
+      "position": { "x": "50%", "y": "50%" },
+      "size": { "width": "100%", "height": "100%" },
+      "z_index": 0,
+      "animations": [
+        { "type": "ken_burns", "params": { "zoom_min": 1.0, "zoom_max": 1.08 } }
+      ]
+    },
+    {
+      "id": "logo",
+      "type": "image",
+      "resource": "logo",
+      "anchor": "top_left",
+      "position": { "x": 40, "y": 232 },
+      "size": { "width": 240 },
+      "opacity": 0.9,
+      "z_index": 10
+    },
+    {
+      "id": "main_title",
+      "type": "text",
+      "text_source": "subtitle",
+      "anchor": "top_center",
+      "position": { "x": "50%", "y": "30%" },
+      "font": "MaShanZheng",
+      "font_size": 72,
+      "color": "#FFF8EB",
+      "stroke_color": "#000000",
+      "stroke_width": 3,
+      "max_width": 900,
+      "line_spacing": 90,
+      "z_index": 20,
+      "animations": [
+        { "type": "typewriter", "params": { "speed": 0.25 } }
+      ]
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "text": "道法自然",
+      "anchor": "bottom_center",
+      "position": { "x": "50%", "y": 1830 },
+      "font": "MaShanZheng",
+      "font_size": 64,
+      "color": "#C8C0B0",
+      "opacity": 0.5,
+      "z_index": 30
+    }
+  ],
+
+  "subtitle": {
+    "karaoke": true,
+    "max_chars": 8
+  },
+
+  "audio": {
+    "voice": { "volume": 1.0 },
+    "music": { "volume": 0.15 }
+  },
+
+  "export": {
+    "format": "mp4",
+    "codec": "libx264",
+    "crf": 18
+  }
+}

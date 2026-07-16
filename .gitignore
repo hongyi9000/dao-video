@@ -1,0 +1,30 @@
+# Temp files
+*.pyc
+__pycache__/
+.DS_Store
+*.tmp
+
+# Media / output
+output/
+media/
+*.mp4
+*.mp3
+*.wav
+!dao-video/requirements.txt
+
+# OpenClaw internal
+openclaw-workspace-state.json
+memory/
+HEARTBEAT.md
+
+# Large models
+*.pt
+*.onnx
+*.safetensors
+
+# Others
+../kefu/
+../zongkong/
+../xiaohongshu/
+../运维代理/
+../运营/
